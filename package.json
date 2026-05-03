@@ -13,7 +13,7 @@
     "joi-date-extensions": "1.2.0",
     "log4js": "5.3.0",
     "moment": "2.24.0",
-    "uuid": "3.3.3"
+    "uuid": "14.0.0"
   },
   "devDependencies": {
     "serverless-pseudo-parameters": "2.5.0"
